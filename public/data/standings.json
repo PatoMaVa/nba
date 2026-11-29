@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-11-29T22:29:41.859298+00:00",
+  "updatedAt": "2026-11-29T23:20:40.211581+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -62,10 +62,24 @@
     },
     {
       "season": "2026-27",
+      "team": "MIA",
+      "team_name": "Miami Heat",
+      "conference": "East",
+      "conference_position": 5,
+      "wins": 12,
+      "losses": 7,
+      "win_pct": 0.6316,
+      "games": 19,
+      "games_back": 0.5,
+      "points_pg": 119.3,
+      "opponent_points_pg": 118.2
+    },
+    {
+      "season": "2026-27",
       "team": "NYK",
       "team_name": "New York Knicks",
       "conference": "East",
-      "conference_position": 5,
+      "conference_position": 6,
       "wins": 12,
       "losses": 7,
       "win_pct": 0.6316,
@@ -76,31 +90,17 @@
     },
     {
       "season": "2026-27",
-      "team": "MIA",
-      "team_name": "Miami Heat",
-      "conference": "East",
-      "conference_position": 6,
-      "wins": 11,
-      "losses": 7,
-      "win_pct": 0.6111,
-      "games": 18,
-      "games_back": 1.0,
-      "points_pg": 119.1,
-      "opponent_points_pg": 118.2
-    },
-    {
-      "season": "2026-27",
       "team": "CLE",
       "team_name": "Cleveland Cavaliers",
       "conference": "East",
       "conference_position": 7,
       "wins": 9,
-      "losses": 10,
-      "win_pct": 0.4737,
-      "games": 19,
-      "games_back": 3.5,
-      "points_pg": 117.4,
-      "opponent_points_pg": 117.0
+      "losses": 11,
+      "win_pct": 0.45,
+      "games": 20,
+      "games_back": 4.0,
+      "points_pg": 117.5,
+      "opponent_points_pg": 117.3
     },
     {
       "season": "2026-27",
