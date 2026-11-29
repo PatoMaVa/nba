@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-11-29T02:04:01.194850+00:00",
+  "updatedAt": "2026-11-29T02:58:37.950189+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -174,31 +174,31 @@
     },
     {
       "season": "2026-27",
-      "team": "CHA",
-      "team_name": "Charlotte Hornets",
+      "team": "BKN",
+      "team_name": "Brooklyn Nets",
       "conference": "East",
       "conference_position": 13,
-      "wins": 4,
-      "losses": 13,
-      "win_pct": 0.2353,
-      "games": 17,
-      "games_back": 7.5,
-      "points_pg": 100.9,
-      "opponent_points_pg": 110.6
+      "wins": 5,
+      "losses": 14,
+      "win_pct": 0.2632,
+      "games": 19,
+      "games_back": 10.5,
+      "points_pg": 110.6,
+      "opponent_points_pg": 119.0
     },
     {
       "season": "2026-27",
-      "team": "BKN",
-      "team_name": "Brooklyn Nets",
+      "team": "CHA",
+      "team_name": "Charlotte Hornets",
       "conference": "East",
       "conference_position": 14,
       "wins": 4,
       "losses": 14,
       "win_pct": 0.2222,
       "games": 18,
-      "games_back": 11.0,
-      "points_pg": 110.2,
-      "opponent_points_pg": 119.2
+      "games_back": 8.0,
+      "points_pg": 101.7,
+      "opponent_points_pg": 111.1
     },
     {
       "season": "2026-27",
