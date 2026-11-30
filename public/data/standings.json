@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-11-30T00:15:15.758650+00:00",
+  "updatedAt": "2026-11-30T01:53:29.032047+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -24,13 +24,13 @@
       "team_name": "Atlanta Hawks",
       "conference": "East",
       "conference_position": 2,
-      "wins": 12,
+      "wins": 13,
       "losses": 6,
-      "win_pct": 0.6667,
-      "games": 18,
+      "win_pct": 0.6842,
+      "games": 19,
       "games_back": 0.0,
-      "points_pg": 115.1,
-      "opponent_points_pg": 112.1
+      "points_pg": 115.9,
+      "opponent_points_pg": 111.8
     },
     {
       "season": "2026-27",
@@ -39,12 +39,12 @@
       "conference": "East",
       "conference_position": 3,
       "wins": 12,
-      "losses": 6,
-      "win_pct": 0.6667,
-      "games": 18,
+      "losses": 7,
+      "win_pct": 0.6316,
+      "games": 19,
       "games_back": 0.0,
-      "points_pg": 112.8,
-      "opponent_points_pg": 106.7
+      "points_pg": 112.2,
+      "opponent_points_pg": 106.8
     },
     {
       "season": "2026-27",
@@ -56,30 +56,16 @@
       "losses": 7,
       "win_pct": 0.6316,
       "games": 19,
-      "games_back": 0.5,
+      "games_back": 1.0,
       "points_pg": 119.3,
       "opponent_points_pg": 118.2
-    },
-    {
-      "season": "2026-27",
-      "team": "NYK",
-      "team_name": "New York Knicks",
-      "conference": "East",
-      "conference_position": 5,
-      "wins": 12,
-      "losses": 7,
-      "win_pct": 0.6316,
-      "games": 19,
-      "games_back": 3.0,
-      "points_pg": 109.4,
-      "opponent_points_pg": 103.4
     },
     {
       "season": "2026-27",
       "team": "BOS",
       "team_name": "Boston Celtics",
       "conference": "East",
-      "conference_position": 6,
+      "conference_position": 5,
       "wins": 12,
       "losses": 8,
       "win_pct": 0.6,
@@ -90,31 +76,45 @@
     },
     {
       "season": "2026-27",
-      "team": "CLE",
-      "team_name": "Cleveland Cavaliers",
+      "team": "NYK",
+      "team_name": "New York Knicks",
       "conference": "East",
-      "conference_position": 7,
-      "wins": 9,
-      "losses": 11,
-      "win_pct": 0.45,
+      "conference_position": 6,
+      "wins": 12,
+      "losses": 8,
+      "win_pct": 0.6,
       "games": 20,
-      "games_back": 4.0,
-      "points_pg": 117.5,
-      "opponent_points_pg": 117.3
+      "games_back": 3.5,
+      "points_pg": 109.3,
+      "opponent_points_pg": 104.8
     },
     {
       "season": "2026-27",
       "team": "ORL",
       "team_name": "Orlando Magic",
       "conference": "East",
-      "conference_position": 8,
-      "wins": 8,
+      "conference_position": 7,
+      "wins": 9,
       "losses": 10,
-      "win_pct": 0.4444,
-      "games": 18,
+      "win_pct": 0.4737,
+      "games": 19,
       "games_back": 4.0,
       "points_pg": 107.9,
-      "opponent_points_pg": 111.2
+      "opponent_points_pg": 110.6
+    },
+    {
+      "season": "2026-27",
+      "team": "CLE",
+      "team_name": "Cleveland Cavaliers",
+      "conference": "East",
+      "conference_position": 8,
+      "wins": 9,
+      "losses": 11,
+      "win_pct": 0.45,
+      "games": 20,
+      "games_back": 3.5,
+      "points_pg": 117.5,
+      "opponent_points_pg": 117.3
     },
     {
       "season": "2026-27",
@@ -122,13 +122,13 @@
       "team_name": "Toronto Raptors",
       "conference": "East",
       "conference_position": 9,
-      "wins": 7,
+      "wins": 8,
       "losses": 11,
-      "win_pct": 0.3889,
-      "games": 18,
-      "games_back": 7.5,
-      "points_pg": 112.2,
-      "opponent_points_pg": 111.0
+      "win_pct": 0.4211,
+      "games": 19,
+      "games_back": 7.0,
+      "points_pg": 112.5,
+      "opponent_points_pg": 110.7
     },
     {
       "season": "2026-27",
@@ -140,7 +140,7 @@
       "losses": 12,
       "win_pct": 0.3684,
       "games": 19,
-      "games_back": 5.5,
+      "games_back": 5.0,
       "points_pg": 115.9,
       "opponent_points_pg": 121.7
     },
@@ -154,7 +154,7 @@
       "losses": 13,
       "win_pct": 0.35,
       "games": 20,
-      "games_back": 6.0,
+      "games_back": 6.5,
       "points_pg": 109.7,
       "opponent_points_pg": 116.2
     },
@@ -168,7 +168,7 @@
       "losses": 14,
       "win_pct": 0.3,
       "games": 20,
-      "games_back": 7.0,
+      "games_back": 6.5,
       "points_pg": 110.8,
       "opponent_points_pg": 115.1
     },
@@ -196,7 +196,7 @@
       "losses": 14,
       "win_pct": 0.2222,
       "games": 18,
-      "games_back": 8.0,
+      "games_back": 8.5,
       "points_pg": 101.7,
       "opponent_points_pg": 111.1
     },
@@ -210,7 +210,7 @@
       "losses": 18,
       "win_pct": 0.1429,
       "games": 21,
-      "games_back": 10.5,
+      "games_back": 10.0,
       "points_pg": 109.0,
       "opponent_points_pg": 119.4
     },
@@ -300,24 +300,10 @@
     },
     {
       "season": "2026-27",
-      "team": "DEN",
-      "team_name": "Denver Nuggets",
-      "conference": "West",
-      "conference_position": 7,
-      "wins": 11,
-      "losses": 6,
-      "win_pct": 0.6471,
-      "games": 17,
-      "games_back": 1.5,
-      "points_pg": 116.2,
-      "opponent_points_pg": 115.0
-    },
-    {
-      "season": "2026-27",
       "team": "DAL",
       "team_name": "Dallas Mavericks",
       "conference": "West",
-      "conference_position": 8,
+      "conference_position": 7,
       "wins": 12,
       "losses": 7,
       "win_pct": 0.6316,
@@ -325,6 +311,20 @@
       "games_back": 4.0,
       "points_pg": 112.8,
       "opponent_points_pg": 111.7
+    },
+    {
+      "season": "2026-27",
+      "team": "DEN",
+      "team_name": "Denver Nuggets",
+      "conference": "West",
+      "conference_position": 8,
+      "wins": 11,
+      "losses": 7,
+      "win_pct": 0.6111,
+      "games": 18,
+      "games_back": 2.0,
+      "points_pg": 115.6,
+      "opponent_points_pg": 115.2
     },
     {
       "season": "2026-27",
@@ -361,12 +361,12 @@
       "conference": "West",
       "conference_position": 11,
       "wins": 9,
-      "losses": 9,
-      "win_pct": 0.5,
-      "games": 18,
-      "games_back": 6.0,
-      "points_pg": 113.6,
-      "opponent_points_pg": 114.9
+      "losses": 10,
+      "win_pct": 0.4737,
+      "games": 19,
+      "games_back": 6.5,
+      "points_pg": 113.1,
+      "opponent_points_pg": 114.8
     },
     {
       "season": "2026-27",
@@ -402,13 +402,13 @@
       "team_name": "Utah Jazz",
       "conference": "West",
       "conference_position": 14,
-      "wins": 3,
+      "wins": 4,
       "losses": 17,
-      "win_pct": 0.15,
-      "games": 20,
-      "games_back": 11.0,
-      "points_pg": 107.8,
-      "opponent_points_pg": 115.6
+      "win_pct": 0.1905,
+      "games": 21,
+      "games_back": 10.5,
+      "points_pg": 108.0,
+      "opponent_points_pg": 115.1
     },
     {
       "season": "2026-27",
