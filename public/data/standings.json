@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-02T03:29:19.391142+00:00",
+  "updatedAt": "2026-12-02T05:44:00.343541+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -81,12 +81,12 @@
       "conference": "East",
       "conference_position": 6,
       "wins": 12,
-      "losses": 8,
-      "win_pct": 0.6,
-      "games": 20,
-      "games_back": 4.0,
-      "points_pg": 109.3,
-      "opponent_points_pg": 104.8
+      "losses": 9,
+      "win_pct": 0.5714,
+      "games": 21,
+      "games_back": 4.5,
+      "points_pg": 109.7,
+      "opponent_points_pg": 105.7
     },
     {
       "season": "2026-27",
@@ -123,12 +123,12 @@
       "conference": "East",
       "conference_position": 9,
       "wins": 8,
-      "losses": 11,
-      "win_pct": 0.4211,
-      "games": 19,
-      "games_back": 7.5,
-      "points_pg": 112.5,
-      "opponent_points_pg": 110.7
+      "losses": 12,
+      "win_pct": 0.4,
+      "games": 20,
+      "games_back": 8.0,
+      "points_pg": 112.6,
+      "opponent_points_pg": 111.1
     },
     {
       "season": "2026-27",
@@ -136,13 +136,13 @@
       "team_name": "Chicago Bulls",
       "conference": "East",
       "conference_position": 10,
-      "wins": 7,
+      "wins": 8,
       "losses": 12,
-      "win_pct": 0.3684,
-      "games": 19,
-      "games_back": 5.5,
-      "points_pg": 115.9,
-      "opponent_points_pg": 121.7
+      "win_pct": 0.4,
+      "games": 20,
+      "games_back": 5.0,
+      "points_pg": 116.3,
+      "opponent_points_pg": 121.5
     },
     {
       "season": "2026-27",
@@ -216,8 +216,8 @@
     },
     {
       "season": "2026-27",
-      "team": "SAS",
-      "team_name": "San Antonio Spurs",
+      "team": "HOU",
+      "team_name": "Houston Rockets",
       "conference": "West",
       "conference_position": 1,
       "wins": 17,
@@ -225,22 +225,22 @@
       "win_pct": 0.7727,
       "games": 22,
       "games_back": 0.0,
-      "points_pg": 117.2,
-      "opponent_points_pg": 106.7
+      "points_pg": 118.3,
+      "opponent_points_pg": 109.1
     },
     {
       "season": "2026-27",
-      "team": "HOU",
-      "team_name": "Houston Rockets",
+      "team": "SAS",
+      "team_name": "San Antonio Spurs",
       "conference": "West",
       "conference_position": 2,
-      "wins": 16,
+      "wins": 17,
       "losses": 5,
-      "win_pct": 0.7619,
-      "games": 21,
-      "games_back": 0.5,
-      "points_pg": 118.2,
-      "opponent_points_pg": 108.9
+      "win_pct": 0.7727,
+      "games": 22,
+      "games_back": 0.0,
+      "points_pg": 117.2,
+      "opponent_points_pg": 106.7
     },
     {
       "season": "2026-27",
@@ -361,12 +361,12 @@
       "conference": "West",
       "conference_position": 11,
       "wins": 9,
-      "losses": 10,
-      "win_pct": 0.4737,
-      "games": 19,
-      "games_back": 6.0,
-      "points_pg": 113.1,
-      "opponent_points_pg": 114.8
+      "losses": 11,
+      "win_pct": 0.45,
+      "games": 20,
+      "games_back": 6.5,
+      "points_pg": 112.2,
+      "opponent_points_pg": 114.2
     },
     {
       "season": "2026-27",
@@ -388,13 +388,13 @@
       "team_name": "LA Clippers",
       "conference": "West",
       "conference_position": 13,
-      "wins": 4,
+      "wins": 5,
       "losses": 15,
-      "win_pct": 0.2105,
-      "games": 19,
-      "games_back": 11.0,
-      "points_pg": 109.2,
-      "opponent_points_pg": 116.1
+      "win_pct": 0.25,
+      "games": 20,
+      "games_back": 10.5,
+      "points_pg": 109.0,
+      "opponent_points_pg": 115.0
     },
     {
       "season": "2026-27",
