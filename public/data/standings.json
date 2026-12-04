@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-04T02:37:04.739702+00:00",
+  "updatedAt": "2026-12-04T03:59:48.848632+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -20,8 +20,8 @@
     },
     {
       "season": "2026-27",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
+      "team": "MIA",
+      "team_name": "Miami Heat",
       "conference": "East",
       "conference_position": 2,
       "wins": 14,
@@ -29,22 +29,22 @@
       "win_pct": 0.6667,
       "games": 21,
       "games_back": 0.0,
-      "points_pg": 111.5,
-      "opponent_points_pg": 105.6
+      "points_pg": 118.9,
+      "opponent_points_pg": 117.5
     },
     {
       "season": "2026-27",
-      "team": "MIA",
-      "team_name": "Miami Heat",
+      "team": "DET",
+      "team_name": "Detroit Pistons",
       "conference": "East",
       "conference_position": 3,
-      "wins": 13,
+      "wins": 14,
       "losses": 7,
-      "win_pct": 0.65,
-      "games": 20,
+      "win_pct": 0.6667,
+      "games": 21,
       "games_back": 0.0,
-      "points_pg": 118.6,
-      "opponent_points_pg": 117.3
+      "points_pg": 111.5,
+      "opponent_points_pg": 105.6
     },
     {
       "season": "2026-27",
@@ -70,7 +70,7 @@
       "losses": 8,
       "win_pct": 0.619,
       "games": 21,
-      "games_back": 0.5,
+      "games_back": 1.0,
       "points_pg": 115.3,
       "opponent_points_pg": 112.2
     },
@@ -98,7 +98,7 @@
       "losses": 10,
       "win_pct": 0.5,
       "games": 20,
-      "games_back": 3.0,
+      "games_back": 3.5,
       "points_pg": 107.7,
       "opponent_points_pg": 109.9
     },
@@ -165,12 +165,12 @@
       "conference": "East",
       "conference_position": 12,
       "wins": 7,
-      "losses": 14,
-      "win_pct": 0.3333,
-      "games": 21,
-      "games_back": 6.5,
-      "points_pg": 109.3,
-      "opponent_points_pg": 116.1
+      "losses": 15,
+      "win_pct": 0.3182,
+      "games": 22,
+      "games_back": 7.5,
+      "points_pg": 109.9,
+      "opponent_points_pg": 116.5
     },
     {
       "season": "2026-27",
@@ -196,7 +196,7 @@
       "losses": 15,
       "win_pct": 0.25,
       "games": 20,
-      "games_back": 8.0,
+      "games_back": 8.5,
       "points_pg": 102.2,
       "opponent_points_pg": 110.3
     },
