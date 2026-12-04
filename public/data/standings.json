@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-04T06:14:01.445981+00:00",
+  "updatedAt": "2026-12-04T07:44:30.314180+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -276,13 +276,13 @@
       "team_name": "Portland Trail Blazers",
       "conference": "West",
       "conference_position": 5,
-      "wins": 14,
+      "wins": 15,
       "losses": 7,
-      "win_pct": 0.6667,
-      "games": 21,
-      "games_back": 2.0,
-      "points_pg": 115.9,
-      "opponent_points_pg": 109.7
+      "win_pct": 0.6818,
+      "games": 22,
+      "games_back": 1.5,
+      "points_pg": 116.0,
+      "opponent_points_pg": 109.6
     },
     {
       "season": "2026-27",
@@ -403,12 +403,12 @@
       "conference": "West",
       "conference_position": 14,
       "wins": 5,
-      "losses": 17,
-      "win_pct": 0.2273,
-      "games": 22,
-      "games_back": 11.5,
+      "losses": 18,
+      "win_pct": 0.2174,
+      "games": 23,
+      "games_back": 12.0,
       "points_pg": 108.3,
-      "opponent_points_pg": 114.9
+      "opponent_points_pg": 115.0
     },
     {
       "season": "2026-27",
