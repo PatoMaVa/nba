@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-05T05:38:21.115606+00:00",
+  "updatedAt": "2026-12-05T06:36:49.777647+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -220,13 +220,13 @@
       "team_name": "San Antonio Spurs",
       "conference": "West",
       "conference_position": 1,
-      "wins": 18,
+      "wins": 19,
       "losses": 5,
-      "win_pct": 0.7826,
-      "games": 23,
+      "win_pct": 0.7917,
+      "games": 24,
       "games_back": 0.0,
-      "points_pg": 117.3,
-      "opponent_points_pg": 106.8
+      "points_pg": 117.8,
+      "opponent_points_pg": 107.4
     },
     {
       "season": "2026-27",
@@ -238,7 +238,7 @@
       "losses": 5,
       "win_pct": 0.7727,
       "games": 22,
-      "games_back": 0.5,
+      "games_back": 1.0,
       "points_pg": 118.3,
       "opponent_points_pg": 109.1
     },
@@ -294,30 +294,16 @@
       "losses": 8,
       "win_pct": 0.6522,
       "games": 23,
-      "games_back": 3.0,
+      "games_back": 3.5,
       "points_pg": 116.3,
       "opponent_points_pg": 109.3
-    },
-    {
-      "season": "2026-27",
-      "team": "DAL",
-      "team_name": "Dallas Mavericks",
-      "conference": "West",
-      "conference_position": 7,
-      "wins": 12,
-      "losses": 9,
-      "win_pct": 0.5714,
-      "games": 21,
-      "games_back": 5.0,
-      "points_pg": 111.5,
-      "opponent_points_pg": 112.0
     },
     {
       "season": "2026-27",
       "team": "DEN",
       "team_name": "Denver Nuggets",
       "conference": "West",
-      "conference_position": 8,
+      "conference_position": 7,
       "wins": 11,
       "losses": 9,
       "win_pct": 0.55,
@@ -325,6 +311,20 @@
       "games_back": 4.5,
       "points_pg": 114.2,
       "opponent_points_pg": 115.2
+    },
+    {
+      "season": "2026-27",
+      "team": "DAL",
+      "team_name": "Dallas Mavericks",
+      "conference": "West",
+      "conference_position": 8,
+      "wins": 12,
+      "losses": 10,
+      "win_pct": 0.5455,
+      "games": 22,
+      "games_back": 6.0,
+      "points_pg": 112.0,
+      "opponent_points_pg": 112.7
     },
     {
       "season": "2026-27",
@@ -378,7 +378,7 @@
       "losses": 16,
       "win_pct": 0.3043,
       "games": 23,
-      "games_back": 11.0,
+      "games_back": 11.5,
       "points_pg": 114.2,
       "opponent_points_pg": 120.8
     },
