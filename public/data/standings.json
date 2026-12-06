@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-06T05:41:23.651827+00:00",
+  "updatedAt": "2026-12-06T06:38:17.081226+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -272,30 +272,30 @@
     },
     {
       "season": "2026-27",
-      "team": "POR",
-      "team_name": "Portland Trail Blazers",
+      "team": "MEM",
+      "team_name": "Memphis Grizzlies",
       "conference": "West",
       "conference_position": 5,
-      "wins": 15,
-      "losses": 7,
-      "win_pct": 0.6818,
-      "games": 22,
-      "games_back": 1.5,
-      "points_pg": 116.0,
-      "opponent_points_pg": 109.6
+      "wins": 16,
+      "losses": 8,
+      "win_pct": 0.6667,
+      "games": 24,
+      "games_back": 3.0,
+      "points_pg": 115.8,
+      "opponent_points_pg": 108.5
     },
     {
       "season": "2026-27",
-      "team": "MEM",
-      "team_name": "Memphis Grizzlies",
+      "team": "POR",
+      "team_name": "Portland Trail Blazers",
       "conference": "West",
       "conference_position": 6,
       "wins": 15,
       "losses": 8,
       "win_pct": 0.6522,
       "games": 23,
-      "games_back": 3.5,
-      "points_pg": 116.3,
+      "games_back": 2.0,
+      "points_pg": 114.8,
       "opponent_points_pg": 109.3
     },
     {
