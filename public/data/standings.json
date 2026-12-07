@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-07T02:44:35.537071+00:00",
+  "updatedAt": "2026-12-07T03:48:07.399904+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -262,13 +262,13 @@
       "team_name": "Minnesota Timberwolves",
       "conference": "West",
       "conference_position": 4,
-      "wins": 17,
+      "wins": 18,
       "losses": 6,
-      "win_pct": 0.7391,
-      "games": 23,
+      "win_pct": 0.75,
+      "games": 24,
       "games_back": 0.0,
-      "points_pg": 116.1,
-      "opponent_points_pg": 106.4
+      "points_pg": 115.6,
+      "opponent_points_pg": 106.3
     },
     {
       "season": "2026-27",
@@ -294,7 +294,7 @@
       "losses": 8,
       "win_pct": 0.6522,
       "games": 23,
-      "games_back": 2.0,
+      "games_back": 2.5,
       "points_pg": 114.8,
       "opponent_points_pg": 109.3
     },
@@ -308,7 +308,7 @@
       "losses": 9,
       "win_pct": 0.55,
       "games": 20,
-      "games_back": 4.5,
+      "games_back": 5.0,
       "points_pg": 114.2,
       "opponent_points_pg": 115.2
     },
@@ -350,7 +350,7 @@
       "losses": 12,
       "win_pct": 0.4783,
       "games": 23,
-      "games_back": 6.0,
+      "games_back": 6.5,
       "points_pg": 112.7,
       "opponent_points_pg": 111.0
     },
@@ -392,7 +392,7 @@
       "losses": 18,
       "win_pct": 0.25,
       "games": 24,
-      "games_back": 11.5,
+      "games_back": 12.0,
       "points_pg": 109.5,
       "opponent_points_pg": 114.8
     },
@@ -403,12 +403,12 @@
       "conference": "West",
       "conference_position": 14,
       "wins": 5,
-      "losses": 16,
-      "win_pct": 0.2381,
-      "games": 21,
-      "games_back": 12.0,
-      "points_pg": 109.6,
-      "opponent_points_pg": 115.4
+      "losses": 17,
+      "win_pct": 0.2273,
+      "games": 22,
+      "games_back": 12.5,
+      "points_pg": 109.3,
+      "opponent_points_pg": 114.9
     },
     {
       "season": "2026-27",
