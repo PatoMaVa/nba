@@ -1,8 +1,8 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-11-30T17:19:36.213158+00:00",
+  "updatedAt": "2026-12-07T17:18:16.647999+00:00",
   "source": "Basketball-Reference",
-  "results": 463,
+  "results": 467,
   "response": [
     {
       "player_name": "Stephen Curry",
@@ -246,7 +246,7 @@
     },
     {
       "player_name": "Jalen Green",
-      "team": "PHO",
+      "team": "NOP",
       "salary": 36251166
     },
     {
@@ -301,7 +301,7 @@
     },
     {
       "player_name": "Dejounte Murray",
-      "team": "NOP",
+      "team": "PHO",
       "salary": 32785071
     },
     {
@@ -1070,6 +1070,16 @@
       "salary": 7896240
     },
     {
+      "player_name": "Kevin Porter Jr.",
+      "team": "MIL",
+      "salary": 7822469
+    },
+    {
+      "player_name": "Kevin Porter Jr.",
+      "team": "ORL",
+      "salary": 7822469
+    },
+    {
       "player_name": "Taylor Hendricks",
       "team": "MEM",
       "salary": 7805900
@@ -1343,11 +1353,6 @@
       "player_name": "Noah Clowney",
       "team": "BRK",
       "salary": 5414034
-    },
-    {
-      "player_name": "Kevin Porter Jr.",
-      "team": "MIL",
-      "salary": 5390700
     },
     {
       "player_name": "Landry Shamet",
@@ -2000,6 +2005,11 @@
       "salary": 2449421
     },
     {
+      "player_name": "Tony Bradley",
+      "team": "UTA",
+      "salary": 2449421
+    },
+    {
       "player_name": "Trendon Watford",
       "team": "NOP",
       "salary": 2449421
@@ -2148,6 +2158,11 @@
       "player_name": "Moussa Cissé",
       "team": "DAL",
       "salary": 2185116
+    },
+    {
+      "player_name": "Cam Thomas",
+      "team": "UTA",
+      "salary": 2175301
     },
     {
       "player_name": "Adou Thiero",
@@ -2318,6 +2333,11 @@
       "player_name": "Taj Gibson",
       "team": "NOP",
       "salary": 148828
+    },
+    {
+      "player_name": "Lawson Lovering",
+      "team": "MEM",
+      "salary": 125581
     }
   ]
 }
