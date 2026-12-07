@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-07T00:14:33.374843+00:00",
+  "updatedAt": "2026-12-07T01:40:26.515733+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -207,12 +207,12 @@
       "conference": "East",
       "conference_position": 15,
       "wins": 5,
-      "losses": 18,
-      "win_pct": 0.2174,
-      "games": 23,
-      "games_back": 9.5,
+      "losses": 19,
+      "win_pct": 0.2083,
+      "games": 24,
+      "games_back": 10.0,
       "points_pg": 110.2,
-      "opponent_points_pg": 119.0
+      "opponent_points_pg": 119.7
     },
     {
       "season": "2026-27",
@@ -384,10 +384,24 @@
     },
     {
       "season": "2026-27",
+      "team": "UTA",
+      "team_name": "Utah Jazz",
+      "conference": "West",
+      "conference_position": 13,
+      "wins": 6,
+      "losses": 18,
+      "win_pct": 0.25,
+      "games": 24,
+      "games_back": 11.5,
+      "points_pg": 109.5,
+      "opponent_points_pg": 114.8
+    },
+    {
+      "season": "2026-27",
       "team": "LAC",
       "team_name": "LA Clippers",
       "conference": "West",
-      "conference_position": 13,
+      "conference_position": 14,
       "wins": 5,
       "losses": 16,
       "win_pct": 0.2381,
@@ -395,20 +409,6 @@
       "games_back": 11.5,
       "points_pg": 109.6,
       "opponent_points_pg": 115.4
-    },
-    {
-      "season": "2026-27",
-      "team": "UTA",
-      "team_name": "Utah Jazz",
-      "conference": "West",
-      "conference_position": 14,
-      "wins": 5,
-      "losses": 18,
-      "win_pct": 0.2174,
-      "games": 23,
-      "games_back": 12.0,
-      "points_pg": 108.3,
-      "opponent_points_pg": 115.0
     },
     {
       "season": "2026-27",
