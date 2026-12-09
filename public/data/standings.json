@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-09T02:26:00.795184+00:00",
+  "updatedAt": "2026-12-09T03:54:25.797918+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -24,13 +24,13 @@
       "team_name": "Boston Celtics",
       "conference": "East",
       "conference_position": 2,
-      "wins": 15,
+      "wins": 16,
       "losses": 8,
-      "win_pct": 0.6522,
-      "games": 23,
-      "games_back": 2.5,
+      "win_pct": 0.6667,
+      "games": 24,
+      "games_back": 2.0,
       "points_pg": 111.3,
-      "opponent_points_pg": 103.0
+      "opponent_points_pg": 102.7
     },
     {
       "season": "2026-27",
@@ -67,11 +67,11 @@
       "conference": "East",
       "conference_position": 5,
       "wins": 14,
-      "losses": 8,
-      "win_pct": 0.6364,
-      "games": 22,
-      "games_back": 0.0,
-      "points_pg": 115.0,
+      "losses": 9,
+      "win_pct": 0.6087,
+      "games": 23,
+      "games_back": 0.5,
+      "points_pg": 114.2,
       "opponent_points_pg": 111.6
     },
     {
