@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-13T00:16:25.236526+00:00",
+  "updatedAt": "2026-12-13T02:15:25.156110+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -207,12 +207,12 @@
       "conference": "East",
       "conference_position": 15,
       "wins": 5,
-      "losses": 20,
-      "win_pct": 0.2,
-      "games": 25,
-      "games_back": 11.0,
-      "points_pg": 110.5,
-      "opponent_points_pg": 120.1
+      "losses": 21,
+      "win_pct": 0.1923,
+      "games": 26,
+      "games_back": 11.5,
+      "points_pg": 110.2,
+      "opponent_points_pg": 120.7
     },
     {
       "season": "2026-27",
@@ -276,13 +276,13 @@
       "team_name": "Memphis Grizzlies",
       "conference": "West",
       "conference_position": 5,
-      "wins": 16,
+      "wins": 17,
       "losses": 9,
-      "win_pct": 0.64,
-      "games": 25,
-      "games_back": 4.0,
-      "points_pg": 114.8,
-      "opponent_points_pg": 108.5
+      "win_pct": 0.6538,
+      "games": 26,
+      "games_back": 3.5,
+      "points_pg": 115.6,
+      "opponent_points_pg": 108.3
     },
     {
       "season": "2026-27",
