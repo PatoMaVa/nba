@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-13T22:56:47.008574+00:00",
+  "updatedAt": "2026-12-13T23:54:43.489550+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -20,10 +20,24 @@
     },
     {
       "season": "2026-27",
+      "team": "BOS",
+      "team_name": "Boston Celtics",
+      "conference": "East",
+      "conference_position": 2,
+      "wins": 17,
+      "losses": 8,
+      "win_pct": 0.68,
+      "games": 25,
+      "games_back": 0.5,
+      "points_pg": 111.4,
+      "opponent_points_pg": 102.8
+    },
+    {
+      "season": "2026-27",
       "team": "MIA",
       "team_name": "Miami Heat",
       "conference": "East",
-      "conference_position": 2,
+      "conference_position": 3,
       "wins": 16,
       "losses": 8,
       "win_pct": 0.6667,
@@ -31,20 +45,6 @@
       "games_back": 0.0,
       "points_pg": 118.8,
       "opponent_points_pg": 116.3
-    },
-    {
-      "season": "2026-27",
-      "team": "BOS",
-      "team_name": "Boston Celtics",
-      "conference": "East",
-      "conference_position": 3,
-      "wins": 16,
-      "losses": 8,
-      "win_pct": 0.6667,
-      "games": 24,
-      "games_back": 1.0,
-      "points_pg": 111.3,
-      "opponent_points_pg": 102.7
     },
     {
       "season": "2026-27",
@@ -109,12 +109,12 @@
       "conference": "East",
       "conference_position": 8,
       "wins": 10,
-      "losses": 13,
-      "win_pct": 0.4348,
-      "games": 23,
-      "games_back": 6.5,
-      "points_pg": 113.4,
-      "opponent_points_pg": 111.8
+      "losses": 14,
+      "win_pct": 0.4167,
+      "games": 24,
+      "games_back": 7.0,
+      "points_pg": 113.2,
+      "opponent_points_pg": 112.0
     },
     {
       "season": "2026-27",
@@ -179,12 +179,12 @@
       "conference": "East",
       "conference_position": 13,
       "wins": 8,
-      "losses": 15,
-      "win_pct": 0.3478,
-      "games": 23,
-      "games_back": 8.5,
-      "points_pg": 111.3,
-      "opponent_points_pg": 116.9
+      "losses": 16,
+      "win_pct": 0.3333,
+      "games": 24,
+      "games_back": 9.0,
+      "points_pg": 111.0,
+      "opponent_points_pg": 116.8
     },
     {
       "season": "2026-27",
@@ -346,12 +346,12 @@
       "team_name": "Oklahoma City Thunder",
       "conference": "West",
       "conference_position": 10,
-      "wins": 12,
+      "wins": 13,
       "losses": 12,
-      "win_pct": 0.5,
-      "games": 24,
-      "games_back": 6.0,
-      "points_pg": 113.1,
+      "win_pct": 0.52,
+      "games": 25,
+      "games_back": 5.5,
+      "points_pg": 113.2,
       "opponent_points_pg": 110.7
     },
     {
