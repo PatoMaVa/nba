@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-13T23:54:43.489550+00:00",
+  "updatedAt": "2026-12-14T01:15:24.683501+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -48,24 +48,10 @@
     },
     {
       "season": "2026-27",
-      "team": "DET",
-      "team_name": "Detroit Pistons",
-      "conference": "East",
-      "conference_position": 4,
-      "wins": 15,
-      "losses": 8,
-      "win_pct": 0.6522,
-      "games": 23,
-      "games_back": 0.0,
-      "points_pg": 111.0,
-      "opponent_points_pg": 105.5
-    },
-    {
-      "season": "2026-27",
       "team": "ATL",
       "team_name": "Atlanta Hawks",
       "conference": "East",
-      "conference_position": 5,
+      "conference_position": 4,
       "wins": 15,
       "losses": 9,
       "win_pct": 0.625,
@@ -73,6 +59,20 @@
       "games_back": 1.0,
       "points_pg": 114.5,
       "opponent_points_pg": 111.7
+    },
+    {
+      "season": "2026-27",
+      "team": "DET",
+      "team_name": "Detroit Pistons",
+      "conference": "East",
+      "conference_position": 5,
+      "wins": 15,
+      "losses": 9,
+      "win_pct": 0.625,
+      "games": 24,
+      "games_back": 0.0,
+      "points_pg": 110.9,
+      "opponent_points_pg": 106.2
     },
     {
       "season": "2026-27",
@@ -126,37 +126,37 @@
       "losses": 15,
       "win_pct": 0.4,
       "games": 25,
-      "games_back": 6.0,
+      "games_back": 5.5,
       "points_pg": 114.9,
       "opponent_points_pg": 117.9
-    },
-    {
-      "season": "2026-27",
-      "team": "CHI",
-      "team_name": "Chicago Bulls",
-      "conference": "East",
-      "conference_position": 10,
-      "wins": 9,
-      "losses": 14,
-      "win_pct": 0.3913,
-      "games": 23,
-      "games_back": 6.0,
-      "points_pg": 114.2,
-      "opponent_points_pg": 120.2
     },
     {
       "season": "2026-27",
       "team": "IND",
       "team_name": "Indiana Pacers",
       "conference": "East",
+      "conference_position": 10,
+      "wins": 10,
+      "losses": 15,
+      "win_pct": 0.4,
+      "games": 25,
+      "games_back": 5.5,
+      "points_pg": 113.3,
+      "opponent_points_pg": 114.1
+    },
+    {
+      "season": "2026-27",
+      "team": "CHI",
+      "team_name": "Chicago Bulls",
+      "conference": "East",
       "conference_position": 11,
       "wins": 9,
-      "losses": 15,
-      "win_pct": 0.375,
-      "games": 24,
-      "games_back": 6.5,
-      "points_pg": 113.0,
-      "opponent_points_pg": 114.3
+      "losses": 14,
+      "win_pct": 0.3913,
+      "games": 23,
+      "games_back": 5.5,
+      "points_pg": 114.2,
+      "opponent_points_pg": 120.2
     },
     {
       "season": "2026-27",
@@ -210,7 +210,7 @@
       "losses": 21,
       "win_pct": 0.1923,
       "games": 26,
-      "games_back": 11.5,
+      "games_back": 11.0,
       "points_pg": 110.2,
       "opponent_points_pg": 120.7
     },
