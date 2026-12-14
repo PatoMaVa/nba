@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-14T04:58:06.538318+00:00",
+  "updatedAt": "2026-12-14T07:03:12.557769+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -374,13 +374,13 @@
       "team_name": "New Orleans Pelicans",
       "conference": "West",
       "conference_position": 12,
-      "wins": 7,
+      "wins": 8,
       "losses": 18,
-      "win_pct": 0.28,
-      "games": 25,
-      "games_back": 13.5,
-      "points_pg": 114.4,
-      "opponent_points_pg": 120.8
+      "win_pct": 0.3077,
+      "games": 26,
+      "games_back": 13.0,
+      "points_pg": 114.7,
+      "opponent_points_pg": 120.3
     },
     {
       "season": "2026-27",
@@ -417,12 +417,12 @@
       "conference": "West",
       "conference_position": 15,
       "wins": 3,
-      "losses": 20,
-      "win_pct": 0.1304,
-      "games": 23,
-      "games_back": 14.5,
-      "points_pg": 106.1,
-      "opponent_points_pg": 118.4
+      "losses": 21,
+      "win_pct": 0.125,
+      "games": 24,
+      "games_back": 15.0,
+      "points_pg": 106.3,
+      "opponent_points_pg": 118.6
     }
   ]
 }
