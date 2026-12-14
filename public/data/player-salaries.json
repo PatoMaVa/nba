@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-07T17:18:16.647999+00:00",
+  "updatedAt": "2026-12-14T17:50:12.482935+00:00",
   "source": "Basketball-Reference",
   "results": 467,
   "response": [
@@ -2220,11 +2220,6 @@
       "salary": 2150917
     },
     {
-      "player_name": "Mason Plumlee",
-      "team": "SAC",
-      "salary": 2139724
-    },
-    {
       "player_name": "John Konchar",
       "team": "MIN",
       "salary": 2055000
@@ -2313,6 +2308,11 @@
       "player_name": "Vasilije Micić",
       "team": "MIL",
       "salary": 666667
+    },
+    {
+      "player_name": "Mason Plumlee",
+      "team": "SAC",
+      "salary": 646088
     },
     {
       "player_name": "Mamadi Diakite",
