@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-17T03:10:47.360926+00:00",
+  "updatedAt": "2026-12-17T03:51:18.953858+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -165,12 +165,12 @@
       "conference": "East",
       "conference_position": 12,
       "wins": 9,
-      "losses": 16,
-      "win_pct": 0.36,
-      "games": 25,
-      "games_back": 9.0,
-      "points_pg": 110.9,
-      "opponent_points_pg": 116.4
+      "losses": 17,
+      "win_pct": 0.3462,
+      "games": 26,
+      "games_back": 9.5,
+      "points_pg": 111.2,
+      "opponent_points_pg": 116.7
     },
     {
       "season": "2026-27",
@@ -290,13 +290,13 @@
       "team_name": "Dallas Mavericks",
       "conference": "West",
       "conference_position": 6,
-      "wins": 14,
+      "wins": 15,
       "losses": 10,
-      "win_pct": 0.5833,
-      "games": 24,
-      "games_back": 7.0,
-      "points_pg": 113.0,
-      "opponent_points_pg": 111.6
+      "win_pct": 0.6,
+      "games": 25,
+      "games_back": 6.5,
+      "points_pg": 113.4,
+      "opponent_points_pg": 111.9
     },
     {
       "season": "2026-27",
