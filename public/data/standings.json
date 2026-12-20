@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-20T20:03:44.609389+00:00",
+  "updatedAt": "2026-12-20T23:33:17.584823+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -104,10 +104,24 @@
     },
     {
       "season": "2026-27",
+      "team": "TOR",
+      "team_name": "Toronto Raptors",
+      "conference": "East",
+      "conference_position": 8,
+      "wins": 12,
+      "losses": 16,
+      "win_pct": 0.4286,
+      "games": 28,
+      "games_back": 8.0,
+      "points_pg": 111.9,
+      "opponent_points_pg": 111.5
+    },
+    {
+      "season": "2026-27",
       "team": "CHI",
       "team_name": "Chicago Bulls",
       "conference": "East",
-      "conference_position": 8,
+      "conference_position": 9,
       "wins": 12,
       "losses": 16,
       "win_pct": 0.4286,
@@ -115,20 +129,6 @@
       "games_back": 4.5,
       "points_pg": 114.7,
       "opponent_points_pg": 118.9
-    },
-    {
-      "season": "2026-27",
-      "team": "TOR",
-      "team_name": "Toronto Raptors",
-      "conference": "East",
-      "conference_position": 9,
-      "wins": 11,
-      "losses": 16,
-      "win_pct": 0.4074,
-      "games": 27,
-      "games_back": 8.5,
-      "points_pg": 112.0,
-      "opponent_points_pg": 111.7
     },
     {
       "season": "2026-27",
@@ -160,31 +160,31 @@
     },
     {
       "season": "2026-27",
-      "team": "WAS",
-      "team_name": "Washington Wizards",
+      "team": "BKN",
+      "team_name": "Brooklyn Nets",
       "conference": "East",
       "conference_position": 12,
       "wins": 10,
       "losses": 18,
       "win_pct": 0.3571,
       "games": 28,
-      "games_back": 8.5,
-      "points_pg": 109.0,
-      "opponent_points_pg": 115.5
+      "games_back": 10.0,
+      "points_pg": 110.5,
+      "opponent_points_pg": 115.6
     },
     {
       "season": "2026-27",
-      "team": "BKN",
-      "team_name": "Brooklyn Nets",
+      "team": "WAS",
+      "team_name": "Washington Wizards",
       "conference": "East",
       "conference_position": 13,
-      "wins": 9,
-      "losses": 18,
-      "win_pct": 0.3333,
-      "games": 27,
-      "games_back": 10.5,
-      "points_pg": 110.7,
-      "opponent_points_pg": 116.1
+      "wins": 10,
+      "losses": 19,
+      "win_pct": 0.3448,
+      "games": 29,
+      "games_back": 9.0,
+      "points_pg": 108.8,
+      "opponent_points_pg": 115.2
     },
     {
       "season": "2026-27",
@@ -249,12 +249,12 @@
       "conference": "West",
       "conference_position": 3,
       "wins": 21,
-      "losses": 7,
-      "win_pct": 0.75,
-      "games": 28,
-      "games_back": 1.5,
-      "points_pg": 118.5,
-      "opponent_points_pg": 109.5
+      "losses": 8,
+      "win_pct": 0.7241,
+      "games": 29,
+      "games_back": 2.0,
+      "points_pg": 118.0,
+      "opponent_points_pg": 109.4
     },
     {
       "season": "2026-27",
