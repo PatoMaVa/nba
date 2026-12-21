@@ -1,8 +1,8 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-14T17:50:12.482935+00:00",
+  "updatedAt": "2026-12-21T16:59:29.691524+00:00",
   "source": "Basketball-Reference",
-  "results": 467,
+  "results": 468,
   "response": [
     {
       "player_name": "Stephen Curry",
@@ -196,7 +196,7 @@
     },
     {
       "player_name": "Michael Porter Jr.",
-      "team": "BRK",
+      "team": "NOP",
       "salary": 40806150
     },
     {
@@ -276,12 +276,12 @@
     },
     {
       "player_name": "Jordan Poole",
-      "team": "NOP",
+      "team": "BRK",
       "salary": 34044642
     },
     {
       "player_name": "Aaron Gordon",
-      "team": "DEN",
+      "team": "LAC",
       "salary": 33658037
     },
     {
@@ -361,7 +361,7 @@
     },
     {
       "player_name": "Trey Murphy III",
-      "team": "NOP",
+      "team": "BRK",
       "salary": 27000000
     },
     {
@@ -606,7 +606,7 @@
     },
     {
       "player_name": "Terance Mann",
-      "team": "BRK",
+      "team": "NOP",
       "salary": 15500000
     },
     {
@@ -696,7 +696,7 @@
     },
     {
       "player_name": "Rui Hachimura",
-      "team": "LAC",
+      "team": "DEN",
       "salary": 14000000
     },
     {
@@ -876,7 +876,7 @@
     },
     {
       "player_name": "Derrick Jones Jr.",
-      "team": "LAC",
+      "team": "DEN",
       "salary": 10476190
     },
     {
@@ -1111,7 +1111,7 @@
     },
     {
       "player_name": "Zeke Nnaji",
-      "team": "DEN",
+      "team": "LAC",
       "salary": 7466667
     },
     {
@@ -1306,7 +1306,7 @@
     },
     {
       "player_name": "Kris Dunn",
-      "team": "LAC",
+      "team": "DEN",
       "salary": 5684800
     },
     {
@@ -2233,6 +2233,11 @@
       "player_name": "Cam Whitmore",
       "team": "CLE",
       "salary": 1819437
+    },
+    {
+      "player_name": "Drew Peterson",
+      "team": "CHI",
+      "salary": 1750018
     },
     {
       "player_name": "Baba Miller",
