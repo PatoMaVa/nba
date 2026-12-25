@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-25T14:59:49.431977+00:00",
+  "updatedAt": "2026-12-25T20:29:20.129858+00:00",
   "source": "BoxScore Lab",
   "license": "CC BY 4.0",
   "results": 504,
@@ -14833,7 +14833,7 @@
       "season": "2026-27",
       "player_name": "Drew Peterson",
       "team": "CHI",
-      "position": "F",
+      "position": null,
       "age": 27.0,
       "games_played": 2,
       "minutes": 11.5667,
