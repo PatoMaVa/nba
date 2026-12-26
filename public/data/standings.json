@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-26T18:27:50.974998+00:00",
+  "updatedAt": "2026-12-26T22:17:41.073909+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -174,10 +174,24 @@
     },
     {
       "season": "2026-27",
+      "team": "WAS",
+      "team_name": "Washington Wizards",
+      "conference": "East",
+      "conference_position": 13,
+      "wins": 12,
+      "losses": 20,
+      "win_pct": 0.375,
+      "games": 32,
+      "games_back": 8.5,
+      "points_pg": 109.3,
+      "opponent_points_pg": 115.0
+    },
+    {
+      "season": "2026-27",
       "team": "BKN",
       "team_name": "Brooklyn Nets",
       "conference": "East",
-      "conference_position": 13,
+      "conference_position": 14,
       "wins": 11,
       "losses": 19,
       "win_pct": 0.3667,
@@ -185,20 +199,6 @@
       "games_back": 11.5,
       "points_pg": 109.8,
       "opponent_points_pg": 114.2
-    },
-    {
-      "season": "2026-27",
-      "team": "WAS",
-      "team_name": "Washington Wizards",
-      "conference": "East",
-      "conference_position": 14,
-      "wins": 11,
-      "losses": 20,
-      "win_pct": 0.3548,
-      "games": 31,
-      "games_back": 9.0,
-      "points_pg": 108.9,
-      "opponent_points_pg": 115.1
     },
     {
       "season": "2026-27",
@@ -319,12 +319,12 @@
       "conference": "West",
       "conference_position": 8,
       "wins": 17,
-      "losses": 13,
-      "win_pct": 0.5667,
-      "games": 30,
-      "games_back": 3.0,
+      "losses": 14,
+      "win_pct": 0.5484,
+      "games": 31,
+      "games_back": 3.5,
       "points_pg": 112.9,
-      "opponent_points_pg": 110.4
+      "opponent_points_pg": 110.8
     },
     {
       "season": "2026-27",
