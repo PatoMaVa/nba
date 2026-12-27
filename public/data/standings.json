@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-26T22:17:41.073909+00:00",
+  "updatedAt": "2026-12-27T01:46:30.629014+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -53,11 +53,11 @@
       "conference": "East",
       "conference_position": 4,
       "wins": 18,
-      "losses": 11,
-      "win_pct": 0.6207,
-      "games": 29,
-      "games_back": 1.0,
-      "points_pg": 114.2,
+      "losses": 12,
+      "win_pct": 0.6,
+      "games": 30,
+      "games_back": 1.5,
+      "points_pg": 114.0,
       "opponent_points_pg": 111.4
     },
     {
@@ -118,22 +118,22 @@
     },
     {
       "season": "2026-27",
-      "team": "CHI",
-      "team_name": "Chicago Bulls",
+      "team": "IND",
+      "team_name": "Indiana Pacers",
       "conference": "East",
       "conference_position": 9,
-      "wins": 13,
+      "wins": 14,
       "losses": 17,
-      "win_pct": 0.4333,
-      "games": 30,
-      "games_back": 4.0,
-      "points_pg": 115.9,
-      "opponent_points_pg": 118.9
+      "win_pct": 0.4516,
+      "games": 31,
+      "games_back": 3.5,
+      "points_pg": 113.9,
+      "opponent_points_pg": 112.7
     },
     {
       "season": "2026-27",
-      "team": "IND",
-      "team_name": "Indiana Pacers",
+      "team": "CHI",
+      "team_name": "Chicago Bulls",
       "conference": "East",
       "conference_position": 10,
       "wins": 13,
@@ -141,8 +141,8 @@
       "win_pct": 0.4333,
       "games": 30,
       "games_back": 4.0,
-      "points_pg": 113.8,
-      "opponent_points_pg": 112.7
+      "points_pg": 115.9,
+      "opponent_points_pg": 118.9
     },
     {
       "season": "2026-27",
@@ -164,13 +164,13 @@
       "team_name": "Charlotte Hornets",
       "conference": "East",
       "conference_position": 12,
-      "wins": 11,
+      "wins": 12,
       "losses": 18,
-      "win_pct": 0.3793,
-      "games": 29,
-      "games_back": 8.0,
-      "points_pg": 104.8,
-      "opponent_points_pg": 108.7
+      "win_pct": 0.4,
+      "games": 30,
+      "games_back": 7.5,
+      "points_pg": 105.0,
+      "opponent_points_pg": 108.6
     },
     {
       "season": "2026-27",
@@ -370,24 +370,10 @@
     },
     {
       "season": "2026-27",
-      "team": "UTA",
-      "team_name": "Utah Jazz",
-      "conference": "West",
-      "conference_position": 12,
-      "wins": 8,
-      "losses": 23,
-      "win_pct": 0.2581,
-      "games": 31,
-      "games_back": 12.5,
-      "points_pg": 111.4,
-      "opponent_points_pg": 117.3
-    },
-    {
-      "season": "2026-27",
       "team": "NOP",
       "team_name": "New Orleans Pelicans",
       "conference": "West",
-      "conference_position": 13,
+      "conference_position": 12,
       "wins": 8,
       "losses": 24,
       "win_pct": 0.25,
@@ -395,6 +381,20 @@
       "games_back": 18.5,
       "points_pg": 112.3,
       "opponent_points_pg": 118.6
+    },
+    {
+      "season": "2026-27",
+      "team": "UTA",
+      "team_name": "Utah Jazz",
+      "conference": "West",
+      "conference_position": 13,
+      "wins": 8,
+      "losses": 24,
+      "win_pct": 0.25,
+      "games": 32,
+      "games_back": 13.0,
+      "points_pg": 111.4,
+      "opponent_points_pg": 117.3
     },
     {
       "season": "2026-27",
