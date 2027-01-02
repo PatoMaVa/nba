@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2027-01-01T20:39:52.776161+00:00",
+  "updatedAt": "2027-01-02T01:41:56.980735+00:00",
   "source": "API Ninjas",
   "results": 30,
   "response": [
@@ -193,12 +193,12 @@
       "conference": "East",
       "conference_position": 14,
       "wins": 12,
-      "losses": 22,
-      "win_pct": 0.3529,
-      "games": 34,
-      "games_back": 8.5,
-      "points_pg": 108.9,
-      "opponent_points_pg": 115.2
+      "losses": 23,
+      "win_pct": 0.3429,
+      "games": 35,
+      "games_back": 9.0,
+      "points_pg": 108.7,
+      "opponent_points_pg": 115.3
     },
     {
       "season": "2026-27",
@@ -220,13 +220,13 @@
       "team_name": "San Antonio Spurs",
       "conference": "West",
       "conference_position": 1,
-      "wins": 30,
+      "wins": 31,
       "losses": 6,
-      "win_pct": 0.8333,
-      "games": 36,
+      "win_pct": 0.8378,
+      "games": 37,
       "games_back": 0.0,
-      "points_pg": 115.6,
-      "opponent_points_pg": 104.6
+      "points_pg": 115.7,
+      "opponent_points_pg": 104.5
     },
     {
       "season": "2026-27",
@@ -252,7 +252,7 @@
       "losses": 11,
       "win_pct": 0.6667,
       "games": 33,
-      "games_back": 6.5,
+      "games_back": 7.0,
       "points_pg": 117.2,
       "opponent_points_pg": 109.9
     },
@@ -266,7 +266,7 @@
       "losses": 11,
       "win_pct": 0.6452,
       "games": 31,
-      "games_back": 7.5,
+      "games_back": 8.0,
       "points_pg": 114.5,
       "opponent_points_pg": 111.4
     },
@@ -294,7 +294,7 @@
       "losses": 13,
       "win_pct": 0.6286,
       "games": 35,
-      "games_back": 7.5,
+      "games_back": 8.0,
       "points_pg": 114.9,
       "opponent_points_pg": 108.9
     },
@@ -392,7 +392,7 @@
       "losses": 28,
       "win_pct": 0.2222,
       "games": 36,
-      "games_back": 22.0,
+      "games_back": 22.5,
       "points_pg": 111.3,
       "opponent_points_pg": 118.0
     },
